@@ -1,0 +1,1 @@
+<FILE:c:\Users\arnon\Documents\Sentinel-main\Sentinel-main\Sentinel-main\src\types\incident.ts>
